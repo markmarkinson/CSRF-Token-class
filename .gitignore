@@ -1,0 +1,11 @@
+# dependencies
+/vendor/
+/composer.lock
+
+# phpunit
+.phpunit.result.cache
+
+# IDE / OS
+/.idea/
+/.vscode/
+.DS_Store
